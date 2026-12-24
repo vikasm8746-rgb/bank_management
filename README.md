@@ -19,7 +19,7 @@ https://bank-management-system-ashy-three.vercel.app
 https://bank-management-system-dyq8.onrender.com
 
 ### GitHub Repository
-https://github.com/Ridafarhin590/Bank-Management-System
+https://github.com/vikasm8746-rgb/bank_management.git
 
 ---
 
